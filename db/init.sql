@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS game;
+
+USE game;
+
+CREATE TABLE results (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    guess INT,
+    result VARCHAR(50)
+);
